@@ -1,0 +1,249 @@
+/* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: antiquewhite;
+    scroll-behavior: smooth;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+
+    background-image: url("back.jpg");
+    background-size: cover;       /* 🔥 makes image fill screen */
+    background-position: center;  /* keeps image centered */
+    background-repeat: no-repeat; /* prevents tiling */
+    background-attachment: fixed; /* optional: parallax effect */
+}
+
+/* ================= BACKGROUND ================= */
+.bg-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    z-index: -2;
+}
+
+#galaxy {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#earth3D {
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    width: 250px;
+    height: 250px;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    z-index: 999;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.6rem;
+    color: #0ff;
+}
+
+.nav-tabs {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-tabs li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-tabs li a:hover,
+.nav-tabs li a.active {
+    color: #0ff;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: #0ff;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-primary {
+    padding: 12px 30px;
+    background-color: #0ff;
+    color: #000;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #06caca;
+    transform: translateY(-3px);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 100px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #0ff;
+}
+
+/* ================= CARDS ================= */
+.services, .portfolio, .pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1 1 250px;
+    max-width: 300px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #0ff;
+}
+
+.card p {
+    color: #fff;
+}
+
+.card span {
+    display: block;
+    font-size: 2rem;
+    margin: 15px 0;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+
+/* ================= PORTFOLIO ================= */
+.project img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.project img:hover {
+    transform: scale(1.05);
+}
+
+/* ================= STATS ================= */
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.stat h2 {
+    font-size: 3rem;
+    color: #0ff;
+}
+
+.stat p {
+    color: #fff;
+    margin-top: 10px;
+}
+
+/* ================= FORM ================= */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+}
+
+/* ================= REVEAL ANIMATIONS ================= */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 768px){
+    .nav-tabs {display:none;}
+    .services, .portfolio, .pricing-cards, .stats-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-text h1 {font-size:2.2rem;}
+    .hero-text p {font-size:1rem;}
+}
