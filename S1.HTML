@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pasifika Codings - Professional Web Solutions</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+<!-- Three.js for 3D Earth -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.155.0/build/three.min.js"></script>
+<!-- TSParticles for galaxy background -->
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<!-- CSS -->
+<link rel="stylesheet" href="S1.CSS">
+</head>
+<body>
+<!-- PROFESSIONAL BACKGROUND -->
+<div class="bg-container">
+    <canvas id="galaxy"></canvas>
+    <div id="earth3D"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">Pasifika Codings</div>
+        <ul class="nav-tabs" id="navMenu">
+            <li><a href="#hero" class="nav-btn active">Home</a></li>
+            <li><a href="about.html" class="nav-btn">About</a></li>
+            
+        </ul>
+        <div id="menuToggle">&#9776;</div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+    <div class="hero-text">
+        <h1>Professional Web Solutions</h1>
+        <p>Custom websites and apps tailored for your business growth.</p>
+        <a href="#services" class="btn-primary">Explore Services</a>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Responsive, modern websites and web applications.</p>
+        </div>
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Intuitive interfaces that enhance user experience.</p>
+        </div>
+        <div class="card">
+            <h3>SEO & Marketing</h3>
+            <p>Grow your audience with effective SEO and digital marketing.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section class="section" id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+        <div class="project"><img src="portfolio1.jpeg" alt="Project 1"></div>
+        <div class="project"><img src="Screenshot_18-3-2026_93134_127.0.0.1.jpeg" alt="Project 2"></div>
+        <div class="project"><img src="portfolio3.jpeg" alt="Project 3"></div>
+    </div>
+</section>
+
+
+
+<!-- PRICING SECTION -->
+<section class="section pricing" id="pricing">
+    <h2>Pricing Packages</h2>
+    <div class="pricing-cards">
+        <div class="card">
+            <h3>Starter</h3>
+            <p>For small projects</p>
+            <span>$299</span>
+            <a href="about.html" class="btn-primary">Book Now</a>
+        </div>
+        <div class="card">
+            <h3>Professional</h3>
+            <p>For medium projects</p>
+            <span>$699</span>
+            <a href="about.html" class="btn-primary">Book Now</a>
+        </div>
+        <div class="card">
+            <h3>Enterprise</h3>
+            <p>Full-scale solutions</p>
+            <span>$1499</span>
+            <a href="about.html" class="btn-primary">Book Now</a>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- JS -->
+<script src="S1.JS"></script>
+</body>
+</html>
